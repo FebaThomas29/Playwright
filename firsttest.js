@@ -1,0 +1,12 @@
+"use strict";
+console.log("FEBA");
+let name1 = "FEB";
+console.log(name1);
+let id = 19;
+console.log(id);
+let isEmployee = true;
+console.log(isEmployee);
+let data = "hello";
+console.log(data);
+let value = 56;
+console.log(value);

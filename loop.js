@@ -1,0 +1,22 @@
+/*let i
+for(i=0;i<=10;i++)
+{
+    console.log(i)
+}*/
+
+/*let j=0
+while(j<5)
+{
+    console.log(j)
+    j++
+}*/
+/*while(true)
+{
+    console.log("This is sample program")
+}*/
+let k=1
+do{
+console.log(k)
+k++
+}
+while(k<3)

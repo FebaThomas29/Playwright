@@ -1,0 +1,135 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - link "logo" [ref=e8] [cursor=pointer]:
+      - /url: index.php
+      - img "logo" [ref=e9]
+    - navigation [ref=e14]:
+      - list [ref=e16]:
+        - listitem [ref=e17]:
+          - link "Home" [ref=e18] [cursor=pointer]:
+            - /url: index.php
+        - listitem [ref=e19]:
+          - link "Input Form" [ref=e20] [cursor=pointer]:
+            - /url: simple-form-demo.php
+        - listitem [ref=e21]:
+          - link "Date Pickers" [ref=e22] [cursor=pointer]:
+            - /url: date-picker.php
+        - listitem [ref=e23]:
+          - link "Table" [ref=e24] [cursor=pointer]:
+            - /url: table-pagination.php
+        - listitem [ref=e25]:
+          - link "Progress Bars" [ref=e26] [cursor=pointer]:
+            - /url: jquery-progress-bar.php
+        - listitem [ref=e27]:
+          - link "Alerts and Modals" [ref=e28] [cursor=pointer]:
+            - /url: bootstrap-alert.php
+        - listitem [ref=e29]:
+          - link "List Box" [ref=e30] [cursor=pointer]:
+            - /url: bootstrap-dual-list.php
+        - listitem [ref=e31]:
+          - link "Others" [ref=e32] [cursor=pointer]:
+            - /url: drag-drop.php
+  - generic [ref=e35]:
+    - generic [ref=e38]:
+      - generic [ref=e39]: Menu
+      - list [ref=e40]:
+        - listitem [ref=e41]:
+          - link "Bootstrap Date Picker" [ref=e42] [cursor=pointer]:
+            - /url: date-picker.php
+        - listitem [ref=e43]:
+          - link "Jquery Date Picker" [ref=e44] [cursor=pointer]:
+            - /url: jquery-date-picker.php
+    - generic [ref=e45]:
+      - generic [ref=e47]:
+        - generic [ref=e48]: Date Picker
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - generic [ref=e52]: Enter Date
+            - generic [ref=e53]:
+              - textbox [active] [ref=e54]
+              - generic [ref=e57]: 
+          - button "Show Date" [ref=e58] [cursor=pointer]
+          - generic [ref=e59]: "Date :"
+      - generic [ref=e61]:
+        - generic [ref=e62]: Date Range Picker
+        - generic [ref=e64]:
+          - generic [ref=e65]:
+            - generic [ref=e66]: Enter Dates
+            - generic [ref=e67]:
+              - textbox [ref=e68]: 05/06/2026 - 05/06/2026
+              - generic [ref=e71]: 
+          - button "Show Date" [ref=e72] [cursor=pointer]
+          - generic [ref=e73]: "Date Range :"
+  - contentinfo [ref=e74]:
+    - paragraph [ref=e77]: © 2021 Obsqura Testing, All Rights Reserved.
+  - table [ref=e80]:
+    - rowgroup [ref=e81]:
+      - row
+      - row "« May 1996 »" [ref=e82]:
+        - columnheader "«" [ref=e83] [cursor=pointer]
+        - columnheader "May 1996" [ref=e84] [cursor=pointer]
+        - columnheader "»" [ref=e85] [cursor=pointer]
+      - row "Su Mo Tu We Th Fr Sa" [ref=e86]:
+        - columnheader "Su" [ref=e87]
+        - columnheader "Mo" [ref=e88]
+        - columnheader "Tu" [ref=e89]
+        - columnheader "We" [ref=e90]
+        - columnheader "Th" [ref=e91]
+        - columnheader "Fr" [ref=e92]
+        - columnheader "Sa" [ref=e93]
+    - rowgroup [ref=e94]:
+      - row "28 29 30 1 2 3 4" [ref=e95]:
+        - cell "28" [ref=e96]
+        - cell "29" [ref=e97]
+        - cell "30" [ref=e98]
+        - cell "1" [ref=e99]
+        - cell "2" [ref=e100]
+        - cell "3" [ref=e101]
+        - cell "4" [ref=e102]
+      - row "5 6 7 8 9 10 11" [ref=e103]:
+        - cell "5" [ref=e104]
+        - cell "6" [ref=e105]
+        - cell "7" [ref=e106]
+        - cell "8" [ref=e107]
+        - cell "9" [ref=e108]
+        - cell "10" [ref=e109]
+        - cell "11" [ref=e110]
+      - row "12 13 14 15 16 17 18" [ref=e111]:
+        - cell "12" [ref=e112]
+        - cell "13" [ref=e113]
+        - cell "14" [ref=e114]
+        - cell "15" [ref=e115]
+        - cell "16" [ref=e116]
+        - cell "17" [ref=e117]
+        - cell "18" [ref=e118]
+      - row "19 20 21 22 23 24 25" [ref=e119]:
+        - cell "19" [ref=e120]
+        - cell "20" [ref=e121]
+        - cell "21" [ref=e122]
+        - cell "22" [ref=e123]
+        - cell "23" [ref=e124]
+        - cell "24" [ref=e125]
+        - cell "25" [ref=e126]
+      - row "26 27 28 29 30 31 1" [ref=e127]:
+        - cell "26" [ref=e128]
+        - cell "27" [ref=e129]
+        - cell "28" [ref=e130]
+        - cell "29" [ref=e131]
+        - cell "30" [ref=e132]
+        - cell "31" [ref=e133]
+        - cell "1" [ref=e134]
+      - row "2 3 4 5 6 7 8" [ref=e135]:
+        - cell "2" [ref=e136]
+        - cell "3" [ref=e137]
+        - cell "4" [ref=e138]
+        - cell "5" [ref=e139]
+        - cell "6" [ref=e140]
+        - cell "7" [ref=e141]
+        - cell "8" [ref=e142]
+    - rowgroup:
+      - row
+      - row
+```
